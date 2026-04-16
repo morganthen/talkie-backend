@@ -42,3 +42,6 @@ Then open `http://localhost:3000`, register an account, and start chatting. Open
 ## Notes
 
 User accounts are stored in memory and reset on server restart. This was intentional - the focus was on the real-time layer, not persistence. A Postgres database would be the next step to make this production-ready.
+
+Live demo: https://talkie-backend-production-fe1b.up.railway.app
+Note: hosted on Railway's trial plan so it may go down once the credit runs out.
